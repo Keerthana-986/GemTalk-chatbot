@@ -155,7 +155,7 @@ const Sidebar = ({ currentChatId, onSelectChat, onNewChat, isOpen, onToggle }) =
               <Form.Group className="position-relative">
                 <Form.Control
                   type="text"
-                  placeholder="Search Talks..."
+                  placeholder="Search conversations..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="search-input pe-5"
@@ -237,66 +237,90 @@ const Sidebar = ({ currentChatId, onSelectChat, onNewChat, isOpen, onToggle }) =
                           )}
                         </div>
                         
-                        {/* Delete confirmation or button - Using divs instead of buttons to avoid nesting */}
+                        {/* Delete confirmation or button - Always visible */}
                         {showDeleteConfirm === chat.id ? (
-                          <div className="delete-confirm d-flex">
-                            <div
-                              className="confirm-btn me-1"
+                          <div className="delete-confirm d-flex" style={{ gap: '5px' }}>
+                            <button
+                              className="confirm-btn"
                               onClick={(e) => confirmDelete(e, chat.id)}
                               title="Confirm delete"
                               style={{ 
                                 background: '#dc3545', 
                                 color: 'white',
-                                width: '24px',
-                                height: '24px',
-                                borderRadius: '50%',
+                                width: '28px',
+                                height: '28px',
+                                borderRadius: '6px',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 cursor: 'pointer',
-                                fontSize: '12px'
+                                fontSize: '14px',
+                                border: 'none',
+                                fontWeight: 'bold',
+                                transition: 'all 0.2s ease'
                               }}
+                              onMouseEnter={(e) => e.target.style.transform = 'scale(1.05)'}
+                              onMouseLeave={(e) => e.target.style.transform = 'scale(1)'}
                             >
                               ✓
-                            </div>
-                            <div
+                            </button>
+                            <button
                               className="cancel-btn"
                               onClick={cancelDelete}
                               title="Cancel"
                               style={{ 
                                 background: '#6c757d', 
                                 color: 'white',
-                                width: '24px',
-                                height: '24px',
-                                borderRadius: '50%',
+                                width: '28px',
+                                height: '28px',
+                                borderRadius: '6px',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 cursor: 'pointer',
-                                fontSize: '12px'
+                                fontSize: '14px',
+                                border: 'none',
+                                fontWeight: 'bold',
+                                transition: 'all 0.2s ease'
                               }}
+                              onMouseEnter={(e) => e.target.style.transform = 'scale(1.05)'}
+                              onMouseLeave={(e) => e.target.style.transform = 'scale(1)'}
                             >
                               ✗
-                            </div>
+                            </button>
                           </div>
                         ) : (
-                          <div
-                            className="delete-chat-btn p-0 text-danger"
+                          <button
+                            className="delete-chat-btn"
                             onClick={(e) => handleDeleteClick(e, chat.id)}
                             title="Delete chat"
                             style={{ 
                               cursor: 'pointer',
-                              opacity: 0,
-                              transition: 'opacity 0.3s ease',
                               display: 'flex',
                               alignItems: 'center',
                               justifyContent: 'center',
-                              width: '28px',
-                              height: '28px'
+                              width: '32px',
+                              height: '32px',
+                              borderRadius: '6px',
+                              border: 'none',
+                              background: 'rgba(220, 53, 69, 0.1)',
+                              color: '#dc3545',
+                              transition: 'all 0.2s ease',
+                              fontSize: '16px'
+                            }}
+                            onMouseEnter={(e) => {
+                              e.target.style.background = '#dc3545';
+                              e.target.style.color = 'white';
+                              e.target.style.transform = 'scale(1.05)';
+                            }}
+                            onMouseLeave={(e) => {
+                              e.target.style.background = 'rgba(220, 53, 69, 0.1)';
+                              e.target.style.color = '#dc3545';
+                              e.target.style.transform = 'scale(1)';
                             }}
                           >
-                            <Trash size={14} />
-                          </div>
+                            <Trash size={16} />
+                          </button>
                         )}
                       </ListGroup.Item>
                     </motion.div>
