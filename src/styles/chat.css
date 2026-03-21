@@ -25,7 +25,7 @@ body {
 
 .navbar-brand {
   color: white !important;
-  font-size: 1.4rem; /* Reduced from 1.6rem */
+  font-size: 1.2rem; /* Reduced from 1.6rem */
   letter-spacing: 0.5px;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
 }
@@ -172,7 +172,7 @@ body {
 }
 
 .message-text {
-  font-size: 1.2rem; /* Reduced from 1.4rem */
+  font-size: 1.0rem; /* Reduced from 1.4rem */
   line-height: 1.5;
   color: inherit;
 }
@@ -186,7 +186,7 @@ body {
 }
 
 .message-time {
-  font-size: 0.9rem !important; /* Reduced from 1rem */
+  font-size: 0.8rem !important; /* Reduced from 1rem */
   margin-top: 3px !important; /* Reduced from 4px */
   opacity: 0.7;
 }
@@ -242,7 +242,7 @@ body {
   border: none !important;
   background: transparent !important;
   padding: 8px 10px !important; /* Reduced from 10px 12px */
-  font-size: 1.2rem; /* Reduced from 1.4rem */
+  font-size: 1.0rem; /* Reduced from 1.4rem */
   line-height: 1.4;
   box-shadow: none !important;
   resize: none;
@@ -383,7 +383,7 @@ body {
 }
 
 .input-footer small {
-  font-size: 0.9rem !important; /* Reduced from 1rem */
+  font-size: 0.8rem !important; /* Reduced from 1rem */
   padding: 3px 14px; /* Reduced from 4px 16px */
   border-radius: 20px; /* Reduced from 24px */
   background: #f7fafc;
@@ -392,9 +392,13 @@ body {
 }
 
 .brand-highlight {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  background-clip: text;
   -webkit-background-clip: text;
+
+  color: transparent;
   -webkit-text-fill-color: transparent;
+
   font-weight: 600;
 }
 
@@ -429,7 +433,7 @@ body {
 }
 
 .sidebar-header h5 {
-  font-size: 1.3rem !important; /* Reduced from 1.5rem */
+  font-size: 1.1rem !important; /* Reduced from 1.5rem */
   color: white;
   margin: 0;
 }
@@ -555,7 +559,7 @@ body {
 }
 
 .chat-title {
-  font-size: 1.1rem !important; /* Reduced from 1.3rem */
+  font-size: 0.8rem !important; /* Reduced from 1.3rem */
   font-weight: 500;
   color: #2d3748;
   max-width: 180px;
@@ -577,7 +581,7 @@ body {
 }
 
 .last-message-preview {
-  font-size: 0.9rem !important; /* Reduced from 1rem */
+  font-size: 0.75rem !important; /* Reduced from 1rem */
   color: #718096;
   max-width: 200px;
   white-space: nowrap;
@@ -708,12 +712,12 @@ body {
 }
 
 .welcome-header h2 {
-  font-size: 2rem !important; /* Reduced from 2.4rem */
+  font-size: 1.6rem !important; /* Reduced from 2.4rem */
   margin-bottom: 0.8rem !important; /* Reduced from 1rem */
 }
 
 .welcome-header h4 {
-  font-size: 1.3rem !important; /* Reduced from 1.6rem */
+  font-size: 1.0rem !important; /* Reduced from 1.6rem */
   color: #4a5568;
 }
 
@@ -737,12 +741,12 @@ body {
 
 .suggestion-text {
   font-weight: 500;
-  font-size: 1.1rem !important; /* Reduced from 1.3rem */
+  font-size: 0.9rem !important; /* Reduced from 1.3rem */
   color: #2d3748;
 }
 
 .suggestion-card small {
-  font-size: 0.9rem !important; /* Reduced from 1rem */
+  font-size: 0.75rem !important; /* Reduced from 1rem */
   color: #718096;
 }
 
@@ -764,13 +768,13 @@ body {
 }
 
 .feature-item h6 {
-  font-size: 1.1rem !important; /* Reduced from 1.3rem */
+  font-size: 0.9rem !important; /* Reduced from 1.3rem */
   margin-top: 6px; /* Reduced from 8px */
   color: #2d3748;
 }
 
 .feature-item small {
-  font-size: 0.9rem !important; /* Reduced from 1rem */
+  font-size: 0.75rem !important; /* Reduced from 1rem */
   color: #718096;
 }
 
